@@ -124,23 +124,16 @@
         Replace "your@email.com" with buyer's email.
         Replace thankyou.html with your own thank-you page if needed.
       -->
-      <form action="https://formsubmit.co/tippasatyanarayana112@gmail.com" method="POST">
+      <form action="https://formsubmit.co/your@email.com" method="POST" class="contact-form">
+        <input type="hidden" name="_captcha" value="false">
+        <input type="hidden" name="_next" value="thankyou.html">
 
-  <!-- Disable captcha -->
-  <input type="hidden" name="_captcha" value="false">
+        <input type="text" name="name" placeholder="Your Name" required>
+        <input type="email" name="email" placeholder="Your Email" required>
+        <textarea name="message" placeholder="Your Message" required></textarea>
 
-  <!-- Redirect after submit -->
-  <input type="hidden" name="_next" value="thankyou.html">
-
-  <!-- Form fields -->
-  <input type="text" name="name" placeholder="Your Name" required>
-  <input type="email" name="email" placeholder="Your Email" required>
-  <textarea name="message" placeholder="Your Message" required></textarea>
-
-  <!-- SUBMIT BUTTON (VERY IMPORTANT) -->
-  <button type="submit">Send Message</button>
-
-</form>
+        <button type="submit" class="btn btn-primary">Send Message</button>
+      </form>
     </div>
   </section>
 
@@ -155,6 +148,7 @@
   <script src="js/script.js"></script>
 </body>
 </html>
+
 
 
 
